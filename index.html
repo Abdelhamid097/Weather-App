@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <!-- description -->
+    <meta name="description" content="weather app.">
+    <meta name="keywords" content="js,HTML, Bootstrap, stylesheets, favicon">
+    <meta name="author" content="Abdelhamid Hafez">
+
+    <!-- FAVICON -->
+    <link rel="icon" href="images/favicon.ico" type="image/png">
+    <!-- Font Awesome Link -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Bootstrap Link -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Main CSS Style -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-dark d-flex align-items-center justify-content-center min-vh-100">
+  <div class="container py-4">
+      
+    <div class="d-flex gap-2 justify-content-center mt-4">
+      <input id="q" class="form-control form-control-lg w-auto" style="min-width:320px" placeholder="Search city (e.g., Cairo, Paris, Tokyo)">
+      <button id="useLocation" class="btn btn-outline-light btn-lg">Use my location</button>
+      <button id="searchBtn" class="btn btn-primary btn-lg">Search</button>
+    </div>
+
+    <div id="alertPlaceholder" class="mb-3"></div>
+
+
+    <div class="wx-card mx-auto">
+      <div class="wx-sky"></div>
+      <div class="wx-content p-4 p-md-5">
+        <div class="row g-4 align-items-center">
+ 
+          <div class="col-md-6 d-flex align-items-center gap-3">
+            <div id="heroIcon" class="display-3">🌤️</div>
+            <div>
+              <div id="summary" class="h5 mb-1">Partly Cloudy</div>
+              <div id="placeTag" class="small opacity-75">Cairo, EG</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 text-md-end">
+            <div id="clock" class="display-4 fw-bold">5:45</div>
+            <div id="daydate" class="small">Saturday, Feb</div>
+            <div id="currentTemp" class="display-6 fw-bold mt-1">24°</div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="wx-strip">
+        <div id="strip" class="row row-cols-4 g-0 text-center"></div>
+      </div>
+    </div>
+
+
+  </div>
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
